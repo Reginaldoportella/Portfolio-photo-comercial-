@@ -1,6 +1,6 @@
 Portella Photo
 
-Portfólio fotográfico minimalista inspirado no visual do AtibaPhoto.com, desenvolvido com
+Portfólio fotográfico minimalista inspirado no visual, desenvolvido com
 Next.js 14 (App Router), TailwindCSS, React Photo Album, Yet-Another-React-Lightbox e Framer Motion.
 
 Scripts
